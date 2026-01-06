@@ -1,0 +1,7 @@
+TTS
+torch
+numpy
+scipy
+tensorboard
+Cython
+pythainlp
